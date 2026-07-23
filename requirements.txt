@@ -1,0 +1,6 @@
+
+cupy-cuda12x
+numpy
+Pillow
+matplotlib
+opencv-python
